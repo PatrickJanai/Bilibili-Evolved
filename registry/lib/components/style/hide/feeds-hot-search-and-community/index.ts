@@ -6,7 +6,7 @@ export const component = defineComponentMetadata({
   tags: [componentsTags.feeds, componentsTags.style],
   author: {
     name: 'PJN',
-    link: 'https://github.com/PJN',
+    link: 'https://github.com/PatrickJanai',
   },
   entry: none,
   urlInclude: [
