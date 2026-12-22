@@ -1,0 +1,57 @@
+// 在桌面窗口缩窄时重排 B 站首页与动态页的固定宽度三栏布局, 避免出现横向滚动条.
+// 断点数值为估算值, 若与当前 B 站布局不符, 可在浏览器中按需微调.
+// 仅覆盖桌面窗口, 不涉及移动端适配.
+
+// 移除 B 站对 html / body 设置的最小宽度, 让页面能随窗口收拢
+@media screen and (max-width: 1200px) {
+  html,
+  body {
+    min-width: 0 !important;
+  }
+}
+
+// 首页 (www.bilibili.com): `.home-container` 三栏
+//   `.left-panel`   频道导航
+//   `.center-panel` 推荐流
+//   `.right-panel`  推广 / 话题 / 公告
+.home-container {
+  @media screen and (max-width: 1200px) {
+    .right-panel {
+      display: none !important;
+    }
+  }
+  @media screen and (max-width: 900px) {
+    .left-panel {
+      display: none !important;
+    }
+    .center-panel {
+      width: 100% !important;
+      max-width: var(--center-width, 632px) !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+  }
+}
+
+// 动态页 (t.bilibili.com): `.bili-dyn-home--member` 三栏
+//   `aside.left`  个人信息 / 关注分组
+//   `main`        动态流
+//   `aside.right` 推荐 / 话题
+.bili-dyn-home--member {
+  @media screen and (max-width: 1200px) {
+    > aside.right {
+      display: none !important;
+    }
+  }
+  @media screen and (max-width: 900px) {
+    > aside.left {
+      display: none !important;
+    }
+    > main {
+      width: 100% !important;
+      max-width: var(--center-width, 556px) !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+  }
+}
