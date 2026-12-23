@@ -38,6 +38,7 @@ export const component = defineComponentMetadata({
     {
       name: componentName,
       style: () => import('./hide-feeds-hot-search-and-community.scss'),
+      important: true,
     },
   ],
   options: {
