@@ -10,7 +10,8 @@ type Options = {
 
 const apply = () => {
   const { centerLayout } = getComponentSettings(componentName).options as Options
-  document.documentElement.classList.toggle(centeredClass, Boolean(centerLayout))
+  // 旧版本安装的组件设置中可能没有 `centerLayout` 键 (值为 `undefined`), 此时应回退到默认开启
+  document.documentElement.classList.toggle(centeredClass, centerLayout !== false)
 }
 
 export const component = defineComponentMetadata({
