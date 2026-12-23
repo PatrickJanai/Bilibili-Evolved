@@ -1,3 +1,5 @@
+$prefix: 'be-hide-feeds-hot-search-and-community';
+
 // 动态页(t.bilibili.com)右侧「社区中心」卡片
 .bili-dyn-banner {
   display: none !important;
@@ -6,4 +8,13 @@
 // 动态页(t.bilibili.com)右侧「热搜」卡片
 .bili-dyn-search-trendings {
   display: none !important;
+}
+
+// 开启「整体居中显示」后, 右侧栏已无可见内容, 隐藏它使左侧栏与动态流整体居中
+html.#{$prefix}-center body #app .bili-dyn-home--member {
+  justify-content: center !important;
+
+  > aside.right {
+    display: none !important;
+  }
 }
