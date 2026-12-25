@@ -6,8 +6,8 @@ export const component = defineComponentMetadata({
   name: 'narrowScreenResponsive',
   displayName: '窄屏自适应',
   author: {
-    name: 'your-github-username',
-    link: 'https://github.com/your-github-username',
+    name: 'PatrickJanai',
+    link: 'https://github.com/PatrickJanai',
   },
   tags: [componentsTags.style, componentsTags.feeds],
   urlInclude: [/^https:\/\/www\.bilibili\.com\/(index\.html)?$/, /^https:\/\/t\.bilibili\.com\//],
