@@ -19,7 +19,7 @@ export const component = defineComponentMetadata({
   displayName: '隐藏动态页热搜与社区中心',
   tags: [componentsTags.feeds, componentsTags.style],
   author: {
-    name: 'PJN',
+    name: 'PatrickJanai',
     link: 'https://github.com/PatrickJanai',
   },
   entry: ({ metadata }) => {
